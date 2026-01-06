@@ -1,0 +1,34 @@
+{
+  "name": "فروشگاه اینترنتی دیجی‌کالا",
+  "short_name": "Digikala",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/images/title-icon/icon192.png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/images/title-icon/icon512.png",
+      "sizes": "512x512"
+    }
+  ],
+  "description": "Digikala Pwa",
+  "id": "/",
+  "background_color": "#000",
+  "theme_color": "#000",
+  "screenshots": [
+    {
+      "src": "/images/mobile.png",
+      "type": "image/png",
+      "sizes": "540x720",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/images/desktop.png",
+      "type": "image/png",
+      "sizes": "1280x720",
+      "form_factor": "wide"
+    }
+  ]
+}
